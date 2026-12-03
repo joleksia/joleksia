@@ -11,27 +11,28 @@
 
 ## Projects:
 ### Header-Only libraries:
-- [itsYakub/Silk](https://github.com/itsYakub/Silk)
-- [itsYakub/glld.h](https://github.com/itsYakub/glld.h)
-- [itsYakub/algebra.h](https://github.com/itsYakub/algebra.h)
-- [itsYakub/window.h](https://github.com/itsYakub/window.h)
-- [itsYakub/da.h](https://github.com/itsYakub/da.h)
-- [itsYakub/noise.h](https://github.com/itsYakub/noise.h)
+- [joleksia/Silk](https://github.com/joleksia/Silk)
+- [joleksia/glld.h](https://github.com/joleksia/glld.h)
+- [joleksia/algebra.h](https://github.com/joleksia/algebra.h)
+- [joleksia/window.h](https://github.com/joleksia/window.h)
+- [joleksia/da.h](https://github.com/joleksia/da.h)
+- [joleksia/noise.h](https://github.com/joleksia/noise.h)
+- [joleksia/thpool.h](https://github.com/joleksia/thpool.h)
 
 ### 42warsaw:
 #### Common Core:
-- [itsYakub/42-libft](https://github.com/itsYakub/42-libft)
-- [itsYakub/42-ft_printf](https://github.com/itsYakub/42-ft_printf)
-- [itsYakub/42-get_next_line](https://github.com/itsYakub/42-get_next_line)
-- [itsYakub/42-minitalk](https://github.com/itsYakub/42-minitalk)
-- [itsYakub/42-so_long](https://github.com/itsYakub/42-so_long)
-- [itsYakub/42-push_swap](https://github.com/itsYakub/42-push_swap)
-- [itsYakub/42-philosophers](https://github.com/itsYakub/42-philosophers)
-- [itsYakub/42-minishell](https://github.com/itsYakub/42-minishell)
-- [itsYakub/42-cub3d](https://github.com/itsYakub/42-cub3d)
-- [itsYakub/42-inception](https://github.com/itsYakub/42-inception)
-- [itsYakub/42-ft_irc](https://github.com/itsYakub/42-ft_irc)
-- [itsYakub/42-ft_transcendence](https://github.com/itsYakub/42-ft_transcendence)
+- [joleksia/42-libft](https://github.com/joleksia/42-libft)
+- [joleksia/42-ft_printf](https://github.com/joleksia/42-ft_printf)
+- [joleksia/42-get_next_line](https://github.com/joleksia/42-get_next_line)
+- [joleksia/42-minitalk](https://github.com/joleksia/42-minitalk)
+- [joleksia/42-so_long](https://github.com/joleksia/42-so_long)
+- [joleksia/42-push_swap](https://github.com/joleksia/42-push_swap)
+- [joleksia/42-philosophers](https://github.com/joleksia/42-philosophers)
+- [joleksia/42-minishell](https://github.com/joleksia/42-minishell)
+- [joleksia/42-cub3d](https://github.com/joleksia/42-cub3d)
+- [joleksia/42-inception](https://github.com/joleksia/42-inception)
+- [joleksia/42-ft_irc](https://github.com/joleksia/42-ft_irc)
+- [joleksia/42-ft_transcendence](https://github.com/joleksia/42-ft_transcendence)
 
 #### Advanced Core:
 - [itsYakub/42-libasm](https://github.com/itsYakub/42-libasm)
